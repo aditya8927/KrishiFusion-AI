@@ -1,0 +1,18 @@
+{
+  "name": "KrishiFusion AI — Integrated Farming Planner",
+  "short_name": "KrishiFusion AI",
+  "description": "One Field. Multiple Harvests. More Income. Smart integrated farming planner for Bihar farmers.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAFAF7",
+  "theme_color": "#166534",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

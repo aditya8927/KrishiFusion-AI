@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /results
+Disallow: /saved-plans
+Disallow: /api/
+
+Sitemap: https://krishifusion-ai.vercel.app/sitemap.xml
